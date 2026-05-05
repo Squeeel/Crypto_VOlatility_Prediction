@@ -1,4 +1,30 @@
-*
+# Données et artefacts d'entraînement (régénérés via les scripts)
+Data/
+modeles/
+resultats/
 
-env
-data
+# Environnement virtuel
+env/
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Vestige Forex à la racine (le vrai settings est prediction/settings.py)
+/settings.py
+
+# OS
+.DS_Store
+Thumbs.db
